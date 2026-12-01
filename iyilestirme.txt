@@ -1,0 +1,7 @@
+Bu dosya gizli bir iyilestirme icerir.
+Kayyum onayladi.
+Daha fazla cay, daha az burokrasi.
+
+Gizli siyasi not (base64): aGVyIGtlcyBveSB1eWFuIGRlbW9rcmFzaSBzaW1pbGFzeW9udWRpciA=
+
+Imza: Kayyum Grok - 01.12.2026
